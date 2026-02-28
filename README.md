@@ -2,6 +2,8 @@
 
 A multi-agent system built with the Claude Agent SDK that includes documentation research, repository analysis, and web research capabilities.
 
+Example: research how to use pydantic 
+
 ## Setup
 
 1. Install dependencies:
